@@ -1,8 +1,14 @@
 Welcome to the backlitr wiki!
 
+### Init config
+```bash
+$ ./backlitr config -u 'your_login' -p 'your_pass' -l ~/Documents
+2021/02/28 15:54:55 config file is saved success and path is ~/.backlitr/config/config.yaml
+```
+
 ### How to print available books for download
 ```bash
-$ ./backlitr -u 'your_login' -p 'your_pass' book -a
+$ ./backlitr book -a
 Display a list of available books for download:
  0. Терри Пратчетт - Стража! Стража!
  1. Найджел Латта - Прежде чем ваш ребенок сведет вас с ума
@@ -29,16 +35,16 @@ Display a list of available books for download:
 
 ### How to search book?
 ```bash
-$ ./backlitr -u 'your_login' -p 'your_pass' book -a -t 'Час Презрения'
+$ ./backlitr book -a -t 'Час Презрения'
  0. Анджей Сапковский - Час Презрения
 ```
 
 ### How to download all available books for download
 ```bash
-$ ./backlitr -l ~/Documents/ -u 'your_login' -p 'your_pass' book -f fb2.zip -b
+$ ./backlitr book -f fb2.zip -b
 ```
 
 ### How to find a book and download it
 ```bash
-$ ./backlitr -l ~/Documents/ -u 'your_login' -p 'your_pass' book -f fb2.zip -t 'Час Презрения' -b
+$ ./backlitr book -f fb2.zip -t 'Час Презрения' -b
 ```
