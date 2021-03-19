@@ -1,14 +1,14 @@
-Welcome to the backlitr wiki!
+Welcome to the litres-backup wiki!
 
 ### Init config
 ```bash
-$ ./backlitr config -u 'your_login' -p 'your_pass' -l ~/Documents
-2021/02/28 15:54:55 config file is saved success and path is ~/.backlitr/config/config.yaml
+$ litres-backup config -u 'your_login' -p 'your_pass' -l ~/Documents
+2021/02/28 15:54:55 config file is saved success and path is ~/.litres-backup/config/config.yaml
 ```
 
 ### How to print available books for download
 ```bash
-$ ./backlitr book -a
+$ litres-backup book -a
 Display a list of available books for download:
  0. Терри Пратчетт - Стража! Стража!
  1. Найджел Латта - Прежде чем ваш ребенок сведет вас с ума
@@ -35,16 +35,16 @@ Display a list of available books for download:
 
 ### How to search book?
 ```bash
-$ ./backlitr book -a -t 'Час Презрения'
+$ litres-backup book -a -t 'Час Презрения'
  0. Анджей Сапковский - Час Презрения
 ```
 
 ### How to download all available books for download
 ```bash
-$ ./backlitr book -f fb2.zip -b
+$ litres-backup book -f fb2.zip -b
 ```
 
 ### How to find a book and download it
 ```bash
-$ ./backlitr book -f fb2.zip -t 'Час Презрения' -b
+$ litres-backup book -f fb2.zip -t 'Час Презрения' -b
 ```
